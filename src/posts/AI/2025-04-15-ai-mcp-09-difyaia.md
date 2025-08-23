@@ -97,7 +97,10 @@ BillPic2Web—AI智读票据，它能够实现票据图片的自动解析并生�
 
 # Dify workflow(Dify精选工作流)
 
-Dify workflow将存储我精心整理的所有与学习相关的Dify工作流。我会不定期进行更新，确保你能找到所需的工作流。
+Dify workflow将存储我精心整理的所有与学习相关的Dify工作流。
+
+我会不定期进行更新，确保你能找到所需的工作流。
+
 | 文件名称 | 文件描述 |文件图示 |
 | :-------------: | :----------: | :------------: |
 | [智筛简历.yml](https://www.bilibili.com/video/BV1mudrYVER1/#reply259480632001)|   “智筛简历”智能体采用多维度、全面且细致的评分方式，为 HR 提供了高效精准的筛选体系。HR 无需再耗费大量时间手动筛选，只需参考智能体的评分结果，即可快速锁定最优简历，大幅提升工作效率，从繁琐的筛选中解放出来，专注于更具战略价值的人力资源管理。  |![](https://github.com/BannyLon/DifyAIA/raw/main/Dify%20workflow/IME/zhixuanjianli.png?raw=true)|
